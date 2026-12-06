@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Sabor em Casa</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <!-- Cabecalho e menu -->
+  <header class="bg-topo py-3 shadow-sm">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <h1 class="h3 text-white mb-0 fw-bold">Sabor em Casa</h1>
+      <nav class="d-flex flex-wrap align-items-center gap-2">
+        <a href="../index.html" class="menu-link">Início</a>
+        <a href="categorias.html" class="menu-link">Categorias</a>
+        <a href="receita.html" class="menu-link">Receitas</a>
+        <a href="sobre.html" class="menu-link">Sobre</a>
+        <a href="contato.html" class="menu-link">Contato</a>
+        <a href="login.html" class="btn btn-light btn-sm fw-bold ms-1">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteudo principal -->
+  <main class="container my-4">
+    <div class="col-md-6 col-lg-5 mx-auto">
+      <div class="card shadow-sm border-0 p-4 my-3">
+        <h2 class="titulo-cor fw-bold text-center mb-2">Área de Login</h2>
+        <p class="text-muted small text-center mb-4">Entre para salvar suas receitas favoritas e acompanhar novidades do portal.</p>
+
+        <form action="../index.html" method="get">
+          <div class="mb-3">
+            <label for="email" class="form-label fw-bold">E-mail</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="seuemail@exemplo.com" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="senha" class="form-label fw-bold">Senha</label>
+            <input type="password" id="senha" class="form-control" placeholder="Digite sua senha" required>
+          </div>
+
+          <div class="form-check mb-3">
+            <input type="checkbox" id="lembrar" class="form-check-input">
+            <label for="lembrar" class="form-check-label">Lembrar meu acesso</label>
+          </div>
+
+          <button type="submit" class="btn btn-receita w-100">Entrar</button>
+        </form>
+
+        <p class="text-center small text-muted mt-3 mb-0">
+          Precisa de ajuda? <a href="contato.html" class="titulo-cor fw-bold text-decoration-none">Fale conosco</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="mt-auto py-3 text-center">
+    <p class="mb-0 small">&copy; 2026 Sabor em Casa - Portal de Receitas Culinárias</p>
+  </footer>
+</body>
+</html>

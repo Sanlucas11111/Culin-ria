@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receitas - Sabor em Casa</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <!-- Cabecalho e menu -->
+  <header class="bg-topo py-3 shadow-sm">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <h1 class="h3 text-white mb-0 fw-bold">Sabor em Casa</h1>
+      <nav class="d-flex flex-wrap align-items-center gap-2">
+        <a href="../index.html" class="menu-link">Início</a>
+        <a href="categorias.html" class="menu-link">Categorias</a>
+        <a href="receita.html" class="menu-link ativo">Receitas</a>
+        <a href="sobre.html" class="menu-link">Sobre</a>
+        <a href="contato.html" class="menu-link">Contato</a>
+        <a href="login.html" class="btn btn-light btn-sm fw-bold ms-1">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteudo principal -->
+  <main class="container my-4">
+    <h2 class="titulo-cor fw-bold mb-3">Detalhes das Receitas</h2>
+
+    <div class="d-flex flex-wrap gap-2 mb-4">
+      <a href="#pudim" class="btn btn-contorno btn-sm">Pudim de Leite</a>
+      <a href="#brigadeiro" class="btn btn-contorno btn-sm">Brigadeiro Caseiro</a>
+      <a href="#lasanha" class="btn btn-contorno btn-sm">Lasanha à Bolonhesa</a>
+      <a href="#suco" class="btn btn-contorno btn-sm">Suco de Laranja</a>
+    </div>
+
+    <!-- Receita 1 (Principal) -->
+    <section id="pudim" class="card shadow-sm border-0 p-3 p-md-4 mb-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-4">
+          <img src="../imagens/pudim.jpg" alt="Pudim de leite condensado inteiro com calda" class="img-receita rounded-3">
+        </div>
+        <div class="col-md-8">
+          <span class="badge badge-destaque mb-2">Receita Principal</span>
+          <h2 class="h4 fw-bold">Pudim de Leite Condensado</h2>
+          <p class="small text-muted"><strong>Categoria:</strong> Sobremesas | <strong>Tempo de preparo:</strong> 60 minutos | <strong>Rendimento:</strong> 8 fatias</p>
+
+          <h3 class="h6 fw-bold titulo-cor mt-3">Ingredientes</h3>
+          <ul>
+            <li>1 lata de leite condensado</li>
+            <li>1 medida (da lata) de leite integral</li>
+            <li>3 ovos inteiros</li>
+            <li>1 xícara (chá) de açúcar para a calda</li>
+          </ul>
+
+          <h3 class="h6 fw-bold titulo-cor">Modo de fazer</h3>
+          <ol class="mb-0">
+            <li>Derreta o açúcar na forma de pudim até formar um caramelo dourado e espalhe nas laterais.</li>
+            <li>Bata o leite condensado, o leite e os ovos no liquidificador por 3 minutos.</li>
+            <li>Despeje a mistura na forma caramelizada e cubra com papel-alumínio.</li>
+            <li>Asse em banho-maria no forno a 180 °C por cerca de 45 minutos, espere gelar e desenforme.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Receita 2 -->
+    <section id="brigadeiro" class="card shadow-sm border-0 p-3 p-md-4 mb-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-4">
+          <img src="../imagens/brigadeiro.jpg" alt="Brigadeiros caseiros" class="img-receita rounded-3">
+        </div>
+        <div class="col-md-8">
+          <h2 class="h4 fw-bold">Brigadeiro Caseiro</h2>
+          <p class="small text-muted"><strong>Categoria:</strong> Doces | <strong>Tempo de preparo:</strong> 25 minutos | <strong>Rendimento:</strong> 20 unidades</p>
+
+          <h3 class="h6 fw-bold titulo-cor mt-3">Ingredientes</h3>
+          <ul>
+            <li>1 lata de leite condensado (395 g)</li>
+            <li>3 colheres (sopa) de chocolate em pó</li>
+            <li>1 colher (sopa) de manteiga</li>
+            <li>Chocolate granulado para enrolar</li>
+          </ul>
+
+          <h3 class="h6 fw-bold titulo-cor">Modo de fazer</h3>
+          <ol class="mb-0">
+            <li>Coloque o leite condensado, a manteiga e o chocolate em pó em uma panela.</li>
+            <li>Cozinhe em fogo baixo, mexendo sempre para não grudar no fundo.</li>
+            <li>Quando a massa começar a desgrudar da panela, desligue o fogo.</li>
+            <li>Deixe esfriar em um prato untado, faça bolinhas e passe no granulado.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Receita 3 -->
+    <section id="lasanha" class="card shadow-sm border-0 p-3 p-md-4 mb-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-4">
+          <img src="../imagens/lasanha.jpg" alt="Lasanha à bolonhesa" class="img-receita rounded-3">
+        </div>
+        <div class="col-md-8">
+          <h2 class="h4 fw-bold">Lasanha à Bolonhesa</h2>
+          <p class="small text-muted"><strong>Categoria:</strong> Salgados | <strong>Tempo de preparo:</strong> 50 minutos | <strong>Rendimento:</strong> 6 porções</p>
+
+          <h3 class="h6 fw-bold titulo-cor mt-3">Ingredientes</h3>
+          <ul>
+            <li>500 g de massa para lasanha</li>
+            <li>500 g de carne moída</li>
+            <li>1 sachê de molho de tomate (340 g)</li>
+            <li>300 g de queijo mussarela fatiado</li>
+            <li>200 g de presunto fatiado</li>
+            <li>1 cebola picada, sal e alho a gosto</li>
+          </ul>
+
+          <h3 class="h6 fw-bold titulo-cor">Modo de fazer</h3>
+          <ol class="mb-0">
+            <li>Refogue a cebola e o alho, adicione a carne moída e tempere com sal.</li>
+            <li>Acrescente o molho de tomate e deixe ferver por 5 minutos.</li>
+            <li>Em um refratário, intercale camadas de molho, massa, presunto e mussarela.</li>
+            <li>Finalize com mussarela por cima e leve ao forno a 180 °C por 30 minutos.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Receita 4 -->
+    <section id="suco" class="card shadow-sm border-0 p-3 p-md-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-4">
+          <img src="../imagens/suco-laranja.jpg" alt="Copo com suco natural de laranja" class="img-receita rounded-3">
+        </div>
+        <div class="col-md-8">
+          <h2 class="h4 fw-bold">Suco Natural de Laranja</h2>
+          <p class="small text-muted"><strong>Categoria:</strong> Bebidas | <strong>Tempo de preparo:</strong> 10 minutos | <strong>Rendimento:</strong> 2 copos</p>
+
+          <h3 class="h6 fw-bold titulo-cor mt-3">Ingredientes</h3>
+          <ul>
+            <li>6 laranjas maduras</li>
+            <li>100 ml de água gelada (opcional)</li>
+            <li>Cubos de gelo a gosto</li>
+            <li>Açúcar ou mel a gosto (opcional)</li>
+          </ul>
+
+          <h3 class="h6 fw-bold titulo-cor">Modo de fazer</h3>
+          <ol class="mb-0">
+            <li>Lave bem as laranjas e corte cada uma ao meio.</li>
+            <li>Esprema as laranjas usando um espremedor manual ou elétrico.</li>
+            <li>Passe o suco por uma peneira para retirar as sementes e o excesso de bagaço.</li>
+            <li>Sirva em copos com gelo na hora para aproveitar melhor o sabor.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-auto py-3 text-center">
+    <p class="mb-0 small">&copy; 2026 Sabor em Casa - Portal de Receitas Culinárias</p>
+  </footer>
+</body>
+</html>

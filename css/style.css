@@ -1,0 +1,85 @@
+/* Cores e ajustes gerais do portal */
+body {
+  background-color: #fffaf4;
+  color: #333333;
+}
+
+.bg-topo {
+  background-color: #b83b2a;
+}
+
+.menu-link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.menu-link:hover,
+.menu-link.ativo {
+  background-color: #922b1d;
+  color: #ffffff;
+}
+
+/* Destaque do pudim e botoes */
+.banner-pudim {
+  background-color: #fff2e2;
+  border: 1px solid #ebd3b8;
+}
+
+.badge-destaque {
+  background-color: #d35400;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.titulo-cor {
+  color: #b83b2a;
+}
+
+.btn-receita {
+  background-color: #b83b2a;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-receita:hover {
+  background-color: #922b1d;
+  color: #ffffff;
+}
+
+.btn-contorno {
+  background-color: #ffffff;
+  color: #b83b2a;
+  border: 1px solid #b83b2a;
+}
+
+.btn-contorno:hover {
+  background-color: #b83b2a;
+  color: #ffffff;
+}
+
+/* Tamanho padrao das imagens */
+.img-banner {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+}
+
+.img-card {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.img-receita {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #2b2b2b;
+  color: #ffffff;
+}
